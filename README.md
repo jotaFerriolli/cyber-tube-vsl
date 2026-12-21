@@ -4,7 +4,7 @@
 
 **Publique uma VSL com um botão de compra que aparece na hora certa.**
 
-[Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Conheça a versão PRO](https://cybertubevsl.pages.dev/)
+[Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Conheça a versão PRO](https://cybertube-pro.pages.dev/?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=upgrade_pro&utm_content=readme_pt_top)
 
 Cole o link de um MP4, escolha a chamada de play e confira o resultado enquanto edita. O estúdio gera um bloco HTML independente para seu site ou para o Elementor. Funciona no navegador, sem cadastro, instalação de pacotes ou servidor de aplicação.
 
@@ -41,7 +41,7 @@ Envie o MP4 para um bucket destinado a arquivos públicos. Para campanhas, conec
 | Testes A/B | Demo simulada | Distribuição e comparação de variantes |
 | Análise de métricas com ChatGPT | — | Prompt editável |
 
-[Ver a apresentação do Cyber Tube PRO ↗](https://cybertubevsl.pages.dev/)
+[Ver a apresentação do Cyber Tube PRO ↗](https://cybertube-pro.pages.dev/?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=upgrade_pro&utm_content=readme_pt_pro)
 
 ## Dados e privacidade
 

@@ -166,7 +166,7 @@ function generate() {
   add('p','O link do MP4 ficará público. Confira o som e o checkout na página publicada.');
 }
 $('generate').onclick=generate;
-function demo(ab) {
+function demo(ab, placement) {
   modal(ab?'Teste A/B · PRO':'Analytics · PRO');
   add('p','Demonstração com dados simulados. A versão Free não coleta essas métricas.');
   if(ab){
@@ -193,8 +193,8 @@ function demo(ab) {
     range.oninput();
   }
   add('p','Conheça o Cyber Tube PRO · R$ 100 à vista, acesso vitalício.');
-  const link=add('a','Conhecer a versão PRO ↗');link.className='pro';link.href='https://cybertubevsl.pages.dev/';link.target='_blank';link.rel='noopener';
+  const link=add('a','Conhecer a versão PRO ↗');link.className='pro';link.href='https://cybertube-pro.pages.dev/?utm_source=cybertube_free&utm_medium=referral&utm_campaign=upgrade_pro&utm_content='+placement;link.target='_blank';link.rel='noopener';
 }
-$('analytics').onclick=$('chart').onclick=()=>demo(false);
-$('ab').onclick=$('compare').onclick=()=>demo(true);
+$('analytics').onclick=$('chart').onclick=e=>demo(false,e.currentTarget.id==='analytics'?'analytics_menu':'analytics_card');
+$('ab').onclick=$('compare').onclick=e=>demo(true,e.currentTarget.id==='ab'?'ab_menu':'ab_card');
 count();

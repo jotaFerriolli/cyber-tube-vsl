@@ -39,7 +39,7 @@ function mountFree(host, config, preview = false) {
         <div class="notice" role="status" hidden></div>
       </div>
       <a class="offer" target="_blank" rel="noopener" hidden></a>
-      <a class="brand" href="https://cybertubevsl.pages.dev/" target="_blank" rel="noopener">⚡ Powered by Cyber Tube VSL</a>
+      <a class="brand" href="https://cybertube-pro.pages.dev/?utm_source=cybertube_free&amp;utm_medium=referral&amp;utm_campaign=upgrade_pro&amp;utm_content=${preview?'player_preview':'player_embed'}" target="_blank" rel="noopener">⚡ Powered by Cyber Tube VSL</a>
     </div>`;
   const get = s => root.querySelector(s);
   const v = get('video'), stage = get('.stage'), prompt = get('.prompt');

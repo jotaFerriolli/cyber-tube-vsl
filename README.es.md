@@ -18,7 +18,7 @@ El reproductor permite pausar, silenciar, ampliar y volver a ver el vídeo. La r
 
 ## Datos y ediciones
 
-Los proyectos y la posición de reproducción se guardan en el navegador. Si borras los datos del sitio, puedes perderlos. Conserva el HTML exportado. El proveedor del vídeo recibe las solicitudes del archivo. Free no envía métricas a Cyber Tube. Las demostraciones usan datos simulados. [Cyber Tube PRO](https://cybertubevsl.pages.dev/) incluye gestión en línea, informes de retención, seguimiento de campañas y pruebas A/B reales.
+Los proyectos y la posición de reproducción se guardan en el navegador. Si borras los datos del sitio, puedes perderlos. Conserva el HTML exportado. El proveedor del vídeo recibe las solicitudes del archivo. Free no envía métricas a Cyber Tube. Las demostraciones usan datos simulados. [Cyber Tube PRO](https://cybertube-pro.pages.dev/?lang=es&utm_source=github&utm_medium=referral&utm_campaign=upgrade_pro&utm_content=readme_es_pro) incluye gestión en línea, informes de retención, seguimiento de campañas y pruebas A/B reales.
 
 ## Licencia
 

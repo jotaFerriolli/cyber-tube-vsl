@@ -18,7 +18,7 @@ The player supports pause, mute, fullscreen and replay. Autoplay and fullscreen 
 
 ## Data and editions
 
-Projects and optional playback positions use local browser storage. Clearing site data can erase them. Keep exported copies. The video host receives media requests. Free sends no analytics to Cyber Tube. Analytics and A/B demos use simulated data. [Cyber Tube PRO](https://cybertubevsl.pages.dev/) adds online management, retention reports, campaign attribution and live A/B testing.
+Projects and optional playback positions use local browser storage. Clearing site data can erase them. Keep exported copies. The video host receives media requests. Free sends no analytics to Cyber Tube. Analytics and A/B demos use simulated data. [Cyber Tube PRO](https://cybertube-pro.pages.dev/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=upgrade_pro&utm_content=readme_en_pro) adds online management, retention reports, campaign attribution and live A/B testing.
 
 ## License
 
