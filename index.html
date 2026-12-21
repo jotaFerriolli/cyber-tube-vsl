@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>Cyber Tube VSL Free · Estúdio de vídeos</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="player.js"></script>
+  <script defer src="studio.js"></script>
+</head>
+<body>
+<header><div class="inner top">
+  <div class="logo"><img src="logo.png" alt="Cyber Tube VSL"><span>FREE</span></div>
+  <nav aria-label="Estúdio">
+    <button id="library">Minhas VSLs <b id="count">0</b></button>
+    <button id="analytics">Analytics</button>
+    <button id="ab">Teste A/B</button>
+  </nav>
+  <a class="pro" href="https://cybertubevsl.pages.dev/" target="_blank" rel="noopener">Conhecer PRO ↗</a>
+</div></header>
+<main class="inner">
+  <div class="headline">
+    <div><div class="eyebrow">ESTÚDIO DE VÍDEOS</div>
+    <h1 id="heading">Criar VSL<span>.</span></h1></div>
+    <button id="new">＋ Nova VSL</button>
+  </div>
+  <div class="layout">
+    <form id="settings">
+      <section>
+        <h2><i>01</i> Vídeo</h2>
+        <label>Nome da VSL<input name="title" required maxlength="90" placeholder="Ex. Apresentação do curso"></label>
+        <label>Link direto do MP4<input name="url" type="url" required placeholder="https://videos.exemplo.com/vsl.mp4"></label>
+        <details><summary>Como hospedar no Cloudflare R2?</summary>
+          <ol><li>Crie um bucket Standard para vídeos públicos no R2 e envie o MP4.</li>
+          <li>Em Configurações, conecte seu domínio. Use a URL pública de desenvolvimento apenas para testes. O acesso público expõe os arquivos do bucket.</li>
+          <li>Abra o arquivo e copie a URL HTTPS completa com o nome do MP4. Teste em uma janela privada.</li></ol>
+          <a href="https://developers.cloudflare.com/r2/buckets/public-buckets/" target="_blank" rel="noopener">Guia da Cloudflare ↗</a>
+        </details>
+        <label>Formato<select name="ratio"><option value="auto">Detectar pelo vídeo</option><option value="horizontal">Horizontal · 16:9</option><option value="vertical">Vertical · 9:16</option></select></label>
+      </section>
+      <section>
+        <h2><i>02</i> Aparência e reprodução</h2>
+        <div class="pair"><label>Chamada de play<input name="call" maxlength="45" value="Aperte o play" required></label>
+        <label>Cor dos botões<input type="color" name="color" value="#5142d8"></label></div>
+        <label class="switch"><input type="checkbox" name="autoplay" checked>Prévia automática sem som</label>
+        <label class="switch"><input type="checkbox" name="smart" checked>Barra de progresso inteligente</label>
+        <label class="switch"><input type="checkbox" name="resume" checked>Continuar de onde parou</label>
+        <p>A barra inteligente avança mais rápido no começo. A oferta segue o tempo real do vídeo.</p>
+      </section>
+      <section>
+        <h2><i>03</i> Oferta <small>Opcional</small></h2>
+        <label>Link de compra<input type="url" name="checkout" placeholder="https://loja.exemplo.com/checkout"></label>
+        <div class="pair"><label>Texto do botão<input name="buy" value="Quero comprar" maxlength="70" required></label>
+        <label>Exibir após (s)<input name="seconds" type="number" min="0" step="1" max="86400" required value="30"></label></div>
+        <button id="testOffer" type="button">Conferir botão na prévia</button>
+      </section>
+    </form>
+    <aside><div class="sticky">
+      <section class="preview">
+        <div class="between"><h2>Prévia ao vivo</h2><small id="status">Aguardando MP4</small></div>
+        <div id="empty">
+          <svg viewBox="0 0 640 350" aria-hidden="true" preserveAspectRatio="none"><defs>
+            <linearGradient id="wave"><stop stop-color="#00e5ff"/><stop offset="0.55" stop-color="#7060ff"/><stop offset="1" stop-color="#d629f5"/></linearGradient>
+          </defs><g id="waves" stroke="url(#wave)" fill="none"/></svg>
+          <button aria-label="Informar link do vídeo" id="start">▶</button>
+          <strong>Adicione o link do seu MP4</strong>
+          <span>Veja suas alterações aqui.</span>
+        </div>
+        <div id="player"></div>
+        <p id="hint">A prévia não registra visitas nem abre o checkout.</p>
+        <div class="actions"><button id="save">Salvar VSL</button><button class="primary" id="generate">Gerar HTML ↗</button></div>
+        <p id="notice" role="status">Projetos salvos somente neste navegador.</p>
+      </section>
+      <section class="teaser"><div class="eyebrow">CYBER TUBE PRO</div>
+        <h2>Quem chegou à oferta?</h2>
+        <p>Explore a retenção e compare duas versões com dados de exemplo.</p>
+        <div class="actions"><button id="chart">Demo Analytics</button><button id="compare">Demo A/B</button></div>
+      </section>
+    </div></aside>
+  </div>
+</main>
+<footer class="inner">Cyber Tube VSL Free · v1.0.0</footer>
+<dialog aria-labelledby="dialog-title">
+  <div class="between"><h2 id="dialog-title"></h2><button id="close" aria-label="Fechar">×</button></div>
+  <div id="content"></div>
+</dialog>
+</body></html>

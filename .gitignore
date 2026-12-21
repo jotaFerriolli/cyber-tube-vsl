@@ -1,0 +1,12 @@
+node_modules/
+.env*
+*.sqlite*
+*.mp4
+*.zip
+*.log
+*.pem
+*.key
+credentials*
+client_secret*
+.DS_Store
+Thumbs.db
